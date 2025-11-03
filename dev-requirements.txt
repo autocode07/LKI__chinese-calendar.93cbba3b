@@ -1,0 +1,7 @@
+-r test-requirements.txt
+
+bump2version
+ipython
+pypandoc
+twine
+wheel
